@@ -1,15 +1,15 @@
 {
   "payload": {
-    "expires_utc": "2027-01-10T14:19:08.894222Z",
-    "inventory_sha256": "463274ff348fdefa1a2619e4b715308558c91426634084b08a82340087f24543",
-    "nonce_b64": "IXARq9rW/SNlqO0B",
-    "plain_sha256": "ccaa92f7b3acfa24949ded2622b71eea9b018c895ee60586326968d36f3556fc",
-    "plain_size_bytes": 189764435,
+    "expires_utc": "2027-01-10T19:56:58.803222Z",
+    "inventory_sha256": "d65619f3900f9f3c4d216ce027f9483f354966bae03cebf5d61d7ac700b135c6",
+    "nonce_b64": "Fa9th7DFrsbiTaGS",
+    "plain_sha256": "375c38fc2648a0e24b59bb39f3afe17b9a46a465031d5973aec3ce12fe7b669c",
+    "plain_size_bytes": 189764122,
     "schema": "zugferd-encrypted-program/2",
-    "sha256": "4478b139da6a3a7a631652ed2cb6c8ffa693a417d7b27fc395610b353301718a",
-    "size_bytes": 189764451,
-    "url": "https://github.com/larsko1505/ZUGFeRD-Updates/releases/download/programm-v1.2.1/ZUGFeRD_1_2_1_Setup.zufexe",
-    "version": "1.2.1"
+    "sha256": "f773da296a96e9a9271eb846f7bb7bab3af81dd1f6693d2623d2f54ab51158ca",
+    "size_bytes": 189764138,
+    "url": "https://github.com/larsko1505/ZUGFeRD-Updates/releases/download/programm-v1.2.2/ZUGFeRD_1_2_2_Setup.zufexe",
+    "version": "1.2.2"
   },
-  "signature": "sLDEvUcnXjFvKD1GzMauTC1MEtBk2zLbgw9Dbnz1R2dGYZ4YMgs/3Plj9NNgTqlOESopmM/MK0WqHjQCDw0+Ag=="
+  "signature": "VaIITGWUuCzJpFGpqNfkrFoPFXE0hRdbt+jPUJ+skcfwaiTwptZU2ZYQ7W0wizpzvqKQ5nCgC2VNNElTKuYXBA=="
 }
