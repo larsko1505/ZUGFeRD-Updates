@@ -1,12 +1,12 @@
 {
   "payload": {
     "schema": "zugferd-encrypted-templates/1",
-    "revision": 5,
-    "expires_utc": "2027-11-21T11:11:29.381281+00:00",
-    "url": "https://github.com/larsko1505/ZUGFeRD-Updates/releases/download/vorlagen-v5/vorlagen-v5.zufenc",
-    "sha256": "b83f02cafbb70064771b60174ab23493029bf627c69d8e58b7d5110887e76d0e",
-    "size_bytes": 432814,
-    "nonce_b64": "H5YUf93cBwFYFcs8"
+    "revision": 6,
+    "expires_utc": "2027-12-15T09:57:38.083113+00:00",
+    "url": "https://github.com/larsko1505/ZUGFeRD-Updates/releases/download/vorlagen-v6/vorlagen-v6.zufenc",
+    "sha256": "c12c02a536182f64c8520e7bddc1bbd409c111f8566a16ad84c7bd2e866f812c",
+    "size_bytes": 432890,
+    "nonce_b64": "R2Xpab/u2OBPES1N"
   },
-  "signature": "wjh0Fs2NMxMVbora6uk8KorPQIvt1ERN3ZF9MiJ+ndBbtILWv1vKVDRFnpPQwQl7h9A6kKE/7/iVLYqTantpAQ=="
+  "signature": "7q8flJghI+5AWrTVlFiC+dsubZosSNP2r6fkpNFCXO4ciIc1Iay+nEZUSVfmSL40svj1Fo2rF4nOJsl5SM92BA=="
 }
